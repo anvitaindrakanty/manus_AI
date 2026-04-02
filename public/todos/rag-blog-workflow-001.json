@@ -1,0 +1,40 @@
+[
+  {
+    "task": "Research RAG architecture patterns in TypeScript",
+    "assigned_to": "researcher",
+    "id": "dbc141c0-e6bc-4d00-91e8-b5ba42b6dc50"
+  },
+  {
+    "task": "Create detailed blog outline",
+    "assigned_to": "planner",
+    "dependencies": [
+      "research"
+    ],
+    "id": "d31f7e02-2614-41ef-a726-811d59b32f3d"
+  },
+  {
+    "task": "Generate TypeScript code examples using LangChain",
+    "assigned_to": "typescript_expert",
+    "dependencies": [
+      "research"
+    ],
+    "id": "c5447eee-018e-47b5-85a7-7f9d78758da6"
+  },
+  {
+    "task": "Write SEO-optimized blog draft",
+    "assigned_to": "blog_writer",
+    "dependencies": [
+      "create_outline",
+      "generate_code"
+    ],
+    "id": "326713eb-d175-4687-ab8f-b02d7adb55bb"
+  },
+  {
+    "task": "Proofread and optimize for SEO",
+    "assigned_to": "editor",
+    "dependencies": [
+      "write_draft"
+    ],
+    "id": "da043c4d-f1a5-44f5-b78e-9cd28716e4ec"
+  }
+]
